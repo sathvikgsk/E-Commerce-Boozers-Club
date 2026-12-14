@@ -100,7 +100,7 @@ const Footer = () => {
         
         <div className="container mx-auto px-4 py-4 text-center space-y-2">
           <p className="text-sm text-muted-foreground">
-            Email us at: <a href="mailto:boozersclub@yahoo.com" className="hover:text-brand-teal transition">boozersclub@yahoo.com</a>
+            Email us at: <a href="mailto:boozersclub@yahoo.com" className="hover:text-brand-teal transition">bzclub@yahoo.com</a>
           </p>
           <p className="text-sm text-muted-foreground">
             WhatsApp: <a href={getWhatsAppLink()} className="hover:text-brand-teal transition">{WHATSAPP_DISPLAY_NUMBER}</a>
@@ -109,7 +109,7 @@ const Footer = () => {
         
         <div className="border-t border-border mt-8 pt-8 text-sm text-muted-foreground text-center">
           <p>&copy; GUNS DON'T NEED AGREEMENTS!</p>
-          <p>&copy; 2027 BOOZER'S CLUB. All rights reserved.</p>
+          <p>&copy; 2027 BZ CLUB. All rights reserved.</p>
         </div>
       </div>
     </footer>
