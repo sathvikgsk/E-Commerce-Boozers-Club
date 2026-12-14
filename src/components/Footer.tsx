@@ -100,7 +100,7 @@ const Footer = () => {
         
         <div className="container mx-auto px-4 py-4 text-center space-y-2">
           <p className="text-sm text-muted-foreground">
-            Email us at: <a href="mailto:boozersclub@yahoo.com" className="hover:text-brand-teal transition">bzclub@yahoo.com</a>
+            Email us at: <a href="mailto:teamboozersclub@gmail.com" className="hover:text-brand-teal transition">support@boozersclub.com</a>
           </p>
           <p className="text-sm text-muted-foreground">
             WhatsApp: <a href={getWhatsAppLink()} className="hover:text-brand-teal transition">{WHATSAPP_DISPLAY_NUMBER}</a>
